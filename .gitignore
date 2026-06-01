@@ -1,0 +1,13 @@
+# Archivos de audio temporales o pruebas manuales
+*.mp3
+*.wav
+temp_youtube*
+
+# Entorno de Python
+__pycache__/
+*.pyc
+
+# Dataset y Tensores (Para evitar superar el límite de 100MB de GitHub)
+# Si necesitas subir tu base de datos procesada, comenta las siguientes líneas
+data/raw/
+data/processed/
